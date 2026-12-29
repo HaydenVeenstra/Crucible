@@ -1,0 +1,6 @@
+{
+  "name": "Crucible",
+  "description": "Self-improving AI elimination arena where models take turns engineering their own prompts to upgrade a GitHub repository until one survivor remains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
